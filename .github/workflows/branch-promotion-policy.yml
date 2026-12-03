@@ -45,7 +45,7 @@ jobs:
 
       - name: Notify user in Pull Request
         if: failure()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const source = context.payload.pull_request.head.ref;
